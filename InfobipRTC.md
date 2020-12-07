@@ -25,7 +25,7 @@ try {
     return showError('Error occurred while obtaining access token!');
   }
   let options = CallOptions.builder().setVideo(true).build();
-  let outgoingCall = await InfobipRTC.call(token, destination, options);
+  let outgoingCall = await InfobipRTC.call(token, 'alice', options);
 
   outgoingCall.on('ringing', () => console.log('Call is ringing.'));
   outgoingCall.on('established', (event) => console.log('Call is established.'));
@@ -58,7 +58,7 @@ try {
     return showError('Error occurred while obtaining access token!');
   }
   
-  let phoneCall = await InfobipRTC.callPhoneNumber(token, destination);
+  let phoneCall = await InfobipRTC.callPhoneNumber(token, '41793026727');
 
   phoneCall.on('ringing', () => console.log('Call is ringing.'));
   phoneCall.on('established', (event) => console.log('Call is established.'));

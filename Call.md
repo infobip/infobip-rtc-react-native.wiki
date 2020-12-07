@@ -17,9 +17,9 @@ none
 
 ### Example
 ```
-let token = await obtainToken();
+let token = await getToken();
 
-let call = await InfobipRTC.call(token, 'Alice');
+let call = await InfobipRTC.call(token, 'alice');
 console.log('Call ID: ' + call.id());
 ```  
   
@@ -47,7 +47,8 @@ none
 ### Example
 ```
 let token = await getToken();
-let call = await InfobipRTC.call(token, 'Alice');
+
+let call = await InfobipRTC.call(token, 'alice');
 call.on('established', (event) => {
     console.log('Call established.');
 });
@@ -68,7 +69,8 @@ none
 ### Example
 ```
 let token = await getToken();
-let call = await InfobipRTC.call(token, 'Alice');
+
+let call = await InfobipRTC.call(token, 'alice');
 call.on('established', (event) => {
     console.log('Call established.');
     call.hangup();
@@ -90,7 +92,8 @@ none
 ### Example
 ```
 let token = await getToken();
-let call = await InfobipRTC.call(token, 'Alice');
+
+let call = await InfobipRTC.call(token, 'alice');
 call.on('established', (event) => {
     console.log('Call established.');
     call.mute(true);
