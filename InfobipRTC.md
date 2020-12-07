@@ -20,7 +20,7 @@ Makes an outgoing call to another user of Infobip's WebRTC platform.
 ### Example
 ```
 try {
-  let token = await obtainToken();
+  let token = await getToken();
   if (!token) {
     return showError('Error occurred while obtaining access token!');
   }
@@ -53,7 +53,7 @@ Makes an outgoing call to given phone number (actual phone device, connected to 
 ### Example
 ```
 try {
-  let token = await obtainToken();
+  let token = await getToken();
   if (!token) {
     return showError('Error occurred while obtaining access token!');
   }
@@ -85,7 +85,7 @@ Makes an outgoing call to Infobip Conversations platform.
 ### Example
 ```
 try {
-  let token = await obtainToken();
+  let token = await getToken();
   if (!token) {
     return showError('Error occurred while obtaining access token!');
   }
