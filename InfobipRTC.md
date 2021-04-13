@@ -226,7 +226,7 @@ Enable push notifications on a physical device for receiving incoming call event
 
 ### Example
 
-#####iOS
+#### iOS
 First you need to register PushKit delegate to be able to receive the latest PushKit Push credentials. 
 We recommend using [`react-native-voip-push-notification`](https://github.com/react-native-webrtc/react-native-voip-push-notification) 
 library in your application. If you successfully register with PushKit, `register` event will be fired on JS side, so you 
@@ -247,7 +247,7 @@ VoipPushNotification.addEventListener('register', (deviceToken) => {
 ```
 
 
-#####Android
+#### Android
 To enable push notifications on Android all you need to do is call this method with your authentication token.
  
 ```javascript
@@ -275,7 +275,7 @@ Handle received push notification with InfobipRTC in order to receive an incomin
 
 ### Example
 
-#####iOS
+#### iOS
 Let's assume you are using [`react-native-voip-push-notification`](https://github.com/react-native-webrtc/react-native-voip-push-notification) library.
 As Apple now forces us to invoke CallKit as soon as possible after receiving VoIP Push Notification on iOS 13 and later, you should use 
 [`react-native-callkeep`](https://github.com/react-native-webrtc/react-native-callkeep) as well. When you receive VoIP Push Notification,
@@ -296,7 +296,7 @@ VoipPushNotification.addEventListener('notification', (payload) => {
 ```
 
 
-#####Android
+#### Android
 In order to receive push notifications, you can use [`react-native-firebase`](https://www.npmjs.com/package/@react-native-firebase/messaging) library in your application.
 To be able to receive the FCM payload, you need to implement the following listeners:
 

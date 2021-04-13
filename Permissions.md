@@ -1,4 +1,4 @@
-####Android
+#### Android
 Audio calls require `RECORD_AUDIO` permission and video calls require `CAMERA` permission.
 
 You can get these permissions using the following code:
@@ -23,7 +23,7 @@ PermissionsAndroid.request(PermissionsAndroid.PERMISSIONS.CAMERA).then((permissi
 ```
 
 
-####iOS
+#### iOS
 Recording audio or video always requires explicit permission from the user.
 iOS requires that your app provide static messages to display to the user when the system asks for camera or microphone permission:
    * If your app uses device cameras, include the `NSCameraUsageDescription` key in your app’s Info.plist file.
