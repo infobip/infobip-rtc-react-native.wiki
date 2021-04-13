@@ -7,6 +7,9 @@
 ## Reference documentation
 - [InfobipRTC](InfobipRTC)
 - [Call](Call)
+- [IncomingCall](IncomingCall)
 - [CallOptions](CallOptions)
 - [CallOptionsBuilder](CallOptionsBuilder)
 - [InfobipRTCVideoView](InfobipRTCVideoView)
+- [User](User)
+- [ErrorCode](ErrorCode)
