@@ -26,7 +26,7 @@ callOptionsBuilder.setVideo(true);
 ## `setCustomData(customData)`
 
 ### Description
-Setter for the `customdata` field. 
+Setter for the `customData` field. 
 
 ### Arguments
 `customData`: `any` - Object containing custom additional information. Empty by default. 
